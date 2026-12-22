@@ -1,0 +1,39 @@
+{
+    "MAE": 1.0605365625570453,
+    "MSE": 4.440541860997858,
+    "RMSE": 2.107259324572526,
+    "R2": 0.6858493743514648,
+    "train_samples": 5285,
+    "test_samples": 1322,
+    "total_samples": 6607,
+    "n_features": 19,
+    "missing_values_before_cleaning": {
+        "Teacher_Quality": 78,
+        "Parental_Education_Level": 90,
+        "Distance_from_Home": 67
+    },
+    "scores_capped_at_100": 1,
+    "algorithm": "RandomForestRegressor",
+    "random_state": 42,
+    "feature_importance": {
+        "Attendance": 0.43220461483888334,
+        "Hours_Studied": 0.25929071804076187,
+        "Previous_Scores": 0.07544494345649415,
+        "Access_to_Resources": 0.03487970303606715,
+        "Parental_Involvement": 0.03454079871371215,
+        "Tutoring_Sessions": 0.03147515936868096,
+        "Family_Income": 0.016571344111679567,
+        "Sleep_Hours": 0.015985071774977582,
+        "Physical_Activity": 0.014875998284475372,
+        "Peer_Influence": 0.014368019562720692,
+        "Parental_Education_Level": 0.01429370009531285,
+        "Motivation_Level": 0.01252760835125489,
+        "Distance_from_Home": 0.011592472584217896,
+        "Teacher_Quality": 0.00982333320371738,
+        "Extracurricular_Activities": 0.0057778083188316535,
+        "School_Type": 0.005310637194217462,
+        "Learning_Disabilities": 0.0047366041409385,
+        "Gender": 0.004646104821481593,
+        "Internet_Access": 0.0016553601015748239
+    }
+}
